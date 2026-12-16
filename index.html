@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EPCLabs — Independent Engineering Benchmarks</title>
+<meta name="description" content="EPCLabs builds deterministic, contamination-resistant benchmarks and evaluation datasets for industrial engineering and capital projects.">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #FFFFFF; color: #000000; }
+  body {
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 40px 24px 72px;
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 2px solid #000000;
+    padding-bottom: 12px;
+    margin-bottom: 48px;
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .brand { font-weight: 700; color: #000000; }
+  nav a {
+    color: #4A4A4A;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 600;
+  }
+  nav a:hover { color: #000000; text-decoration: underline; }
+  h1 {
+    font-size: 32px;
+    line-height: 1.18;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    font-weight: 700;
+  }
+  .lead {
+    font-size: 17px;
+    color: #333333;
+    margin: 0 0 40px;
+    max-width: 680px;
+  }
+  h2 {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    border-bottom: 1.5px solid #000000;
+    padding-bottom: 6px;
+    margin: 40px 0 20px;
+  }
+  .card {
+    border: 1px solid #CFCFCF;
+    border-left: 3px solid #000000;
+    background: #FAFAFA;
+    padding: 22px 24px;
+    margin-bottom: 20px;
+  }
+  .card-meta {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #595959;
+    margin-bottom: 6px;
+  }
+  .card h3 {
+    margin: 0 0 10px;
+    font-size: 20px;
+    line-height: 1.25;
+  }
+  .card p {
+    margin: 0 0 16px;
+    color: #222222;
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .btn {
+    display: inline-block;
+    padding: 9px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1.5px solid #000000;
+    color: #FFFFFF;
+    background: #000000;
+  }
+  .btn:hover { background: #262626; }
+  .btn-secondary {
+    color: #000000;
+    background: #FFFFFF;
+  }
+  .btn-secondary:hover { background: #F2F2F2; }
+  .principles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    margin-top: 12px;
+  }
+  .principle {
+    border-top: 1px solid #CFCFCF;
+    padding-top: 12px;
+  }
+  .principle strong {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 4px;
+  }
+  .principle span {
+    font-size: 13.5px;
+    color: #4A4A4A;
+  }
+  footer {
+    margin-top: 64px;
+    padding-top: 16px;
+    border-top: 1px solid #D9D9D9;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 13px;
+    color: #595959;
+  }
+  footer a { color: #000000; text-decoration: none; font-weight: 600; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="brand">EPCLabs</span>
+    <nav>
+      <a href="https://epcbench.com">EPCBench</a>
+      <a href="mailto:peter@epclabs.io">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Deterministic evaluation for industrial engineering AI.</h1>
+    <p class="lead">
+      EPCLabs builds private, physics-verified benchmarks and evaluation datasets for capital projects, process plants, and multi-discipline engineering workflows.
+    </p>
+
+    <h2>Active Releases</h2>
+    <div class="card">
+      <div class="card-meta">Release v1.0 · December 2026 · Cohort epc-8h-v1</div>
+      <h3>EPCBench v1.0 — Multi-Discipline Process &amp; Plant FEED</h3>
+      <p>
+        12 private, deterministically graded Front-End Engineering Design (FEED) packages spanning a gas processing plant, a chemical plant and utilities complex, and a pipeline and export terminal. Graded against coupled clean-room physics solvers, hidden upset cases, and bounded inter-discipline checks.
+      </p>
+      <div class="actions">
+        <a class="btn" href="https://epcbench.com">View EPCBench v1.0 Report</a>
+        <a class="btn btn-secondary" href="https://epcbench.com/EPCBench_v1.0.pdf">Download PDF</a>
+      </div>
+    </div>
+
+    <h2>Evaluation Principles</h2>
+    <div class="principles">
+      <div class="principle">
+        <strong>100% Deterministic Grading</strong>
+        <span>Zero LLM-as-a-judge rubrics. Every submission is checked against coupled physical, mechanical, safety, and cost constraints.</span>
+      </div>
+      <div class="principle">
+        <strong>Private Held-Out Tasks</strong>
+        <span>Evaluation packages remain private to prevent training contamination, anchored by published SHA-256 cryptographic commitments.</span>
+      </div>
+      <div class="principle">
+        <strong>Harness Parity</strong>
+        <span>Models are benchmarked under uniform wall-clock, turn, token, and reasoning-effort controls with voided-run transparency.</span>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <span>EPCLabs · Independent Engineering Evaluation</span>
+    <span>Enquiries &amp; lab evaluations: <a href="mailto:peter@epclabs.io">peter@epclabs.io</a></span>
+  </footer>
+</div>
+</body>
+</html>
